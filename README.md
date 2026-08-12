@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ayya Mess — deployment package
 
 ```
@@ -91,3 +92,7 @@ verify the layout before wiring up hardware.
   swapping the `sqlite3` calls in `app.py` for Postgres is a contained
   change — the route logic and JSON shapes don't need to move.
 "# RMS" 
+=======
+# RMS
+RESTAURANT MANAGEMENT SYSTEM
+>>>>>>> b7c2e5e126f6a03fda6a11d62c0b933904345b65
